@@ -2,6 +2,7 @@
 
 ## 1. Información general
 
+**nombres: eddiesantigo quintero,juan esteban perez**
 **Servidor:** srv-quintero  
 **Sistema operativo:** Ubuntu Server 26.04  
 **Usuario administrativo:** vboxuser  
