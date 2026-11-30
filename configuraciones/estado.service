@@ -1,0 +1,45 @@
+[Unit]
+Description=Servicio de estado del servidor
+After=network.target
+
+[Service]
+Type=simple
+DynamicUser=true
+WorkingDirectory=/srv/estado
+ExecStart=/usr/bin/python3 -m http.server 8080 --bind 0.0.0.0
+
+Restart=always
+RestartSec=5
+
+MemoryMax=100M
+TasksMax=20
+
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectKernelLogs=true
+ProtectControlGroups=true
+ProtectClock=true
+ProtectHostname=true
+ProtectProc=invisible
+ProcSubset=pid
+
+RestrictSUIDSGID=true
+RestrictRealtime=true
+RestrictNamespaces=true
+LockPersonality=true
+MemoryDenyWriteExecute=true
+SystemCallArchitectures=native
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+
+CapabilityBoundingSet=
+AmbientCapabilities=
+RemoveIPC=true
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

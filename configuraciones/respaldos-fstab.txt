@@ -1,0 +1,2 @@
+# Montaje del volumen lógico de respaldos
+UUID=b995569f-e790-4a89-ad56-88ed77b44d53 /srv/respaldos ext4 defaults,nodev,nosuid,noexec 0 2
